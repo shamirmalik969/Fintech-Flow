@@ -2,8 +2,8 @@
 
 A full-stack fintech web application built with React.js (frontend) and Node.js/Express.js (backend).
 
-**Student Name:** ______________________________
-**Roll No:** ______________________________
+**Student Name:** Shamir Malik
+**Roll No:** 23i-5568
 
 ---
 
